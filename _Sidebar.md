@@ -1,0 +1,1 @@
+[C# Basics](https://github.com/Cirate/interview-questions/wiki?fbclid=IwAR1zs_mJjX9sdPhoGscmyZYHvNQlbNULxMnlpqdEv2aNQd3fIKks-7YZnd0#basics)
