@@ -27,6 +27,7 @@
 1. When should you throw an `exception`? Is there any downside to `exception` driven development?
 1. How can you ensure that certain code will always be called, regardless of exception being thrown?
 1. Does order in catching exceptions matter?
+1. Which type would you use to store a monetary value?
 ### Asynchronous
 1. Describe mechanism of `async` and `await`.
 1. Can you await `async void` method?
