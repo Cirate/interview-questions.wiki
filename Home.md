@@ -1,12 +1,15 @@
 # Interview Questions
 ## C#
 ### Basics
-1. Describe differences between `reference` and `value` types. 
+1. Describe differences between `reference` and `value` types.
 1. Where in the memory are stored `reference` and `value` types?
 1. Can we create our own `value` type?
 1. Does value type support `inheritance`?
 1. Can value type implement an `interface`?
 1. Can you override default, parameterless constructor of a `value` type?
+1. Which kind of type is `string`?
+1. Can a `string` be modified? 
+1. When would you use a `StringBuilder`?
 1. What are the differences between an `interface` and an `abstract class`?
 1. In which ways can you implement multiple `interfaces` which have common method signature?
 1. Describe `polymorphism`.
